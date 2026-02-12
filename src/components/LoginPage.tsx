@@ -198,7 +198,7 @@ export default function LoginPage() {
               OSLD
             </CardTitle>
             <CardDescription className="text-center text-slate-600 text-base pt-1">
-              Office of Student Leadership and Development
+              Management System
             </CardDescription>
           </CardHeader>
           <CardContent className="px-8 pb-8">
